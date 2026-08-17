@@ -81,7 +81,7 @@ public class MyStringBuilder { //Originator\Создатель при испол
 
     private static final class Snapshot {//Memento
 
-        private final String value;
+        private final String value ;
 
         private Snapshot(String value) {
             this.value = value;
